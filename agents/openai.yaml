@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dark Mode Skill"
+  short_description: "基于项目色值映射创建、检查页面深色模式实现是否合规"
+  default_prompt: "Use $dark-mode-skill to check whether this page's dark mode colors match the project mapping."
